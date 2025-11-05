@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100%;
+            background-color: rgb(117, 29, 199);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+            font-family: "Poppins", sans-serif;
+            font-weight: 30px;
+            font-style: normal;
+        }
+
+        .box {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 20px 20px 0 1px rgb(82, 37, 124);
+            box-sizing: border-box;
+            height: 500px;
+            width: 300px;
+        }
+
+        .box p {
+            color: rgb(117, 29, 199);
+            text-align: center;
+            padding: 20px;
+            font-size: 20px;
+        }
+
+        form {
+
+            padding: 20px;
+
+
+        }
+
+        input {
+            box-shadow: 3px 4px 1px 1px;
+            border-radius: 4px;
+            width: 250px;
+            height: 30px;
+            margin-bottom: 40px;
+        }
+
+        button {
+            font-size: 13px;
+            margin-left: 6px;
+            width: 250px;
+            height: 40px;
+            border-radius: 20px;
+            background-color: rgb(107, 26, 182);
+            box-shadow: 3px 4px 1px 1px;
+            margin-bottom: 30px;
+        }
+
+        span {
+            color: blueviolet;
+        }
+
+        .container-nav {
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+
+        .main-nav {
+            width: fit-content;
+            height: fit-content;
+            border-radius: 15px;
+            background-color: rgba(176, 191, 203, 0.491);
+            margin: 10px;
+            box-sizing: border-box;
+
+
+        }
+
+        .navigation-bar {
+
+            padding-left: 15px;
+            display: flex;
+            text-align: center;
+            gap: 40px;
+
+
+
+        }
+
+        .navigation-bar nav {
+            display: flex;
+            flex-wrap: wrap;
+            text-align: center;
+            align-items: center;
+            gap: 50px;
+            padding: 10px;
+        }
+
+        .navigation-bar nav a {
+            height: 30px;
+            width: 100px;
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+            padding: 3px;
+
+        }
+
+        .navigation-bar nav a:hover {
+            border-radius: 10px;
+            width: 100px;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-nav">
+        <div class="main-nav">
+            <div class="navigation-bar">
+                <img src="https://graphicsfamily.com/wp-content/uploads/edd/2021/06/Editable-Photoshop-Food-Logo-Design-PNG-Transparent.png"
+                    height="70px" width="70px" alt="">
+
+                <nav>
+                    <a href="home.html">Home</a>
+                    <a href="products.html">Services</a>
+                    <a href="contact.html">Contacts</a>
+                    <a href="contact.html">About Us</a>
+                    <a href="login.html">Log in</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="box">
+            <p><b>SIGN UP</b></p>
+            <form>
+                <table>
+                    <thead>
+                        <tr>
+                            <td><label for="name"><b>Name</b></label></td>
+                        </tr>
+                        <tr>
+                            <td><input style="padding-left: 10px;" type="text" id="name"
+                                    placeholder="Enter your full Name"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email"><b>Email</b></label></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input style="padding-left: 10px;" type="email" id="email"
+                                    placeholder="Enter your email">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="password"><b>Password</b></label></td>
+                        </tr>
+                        <tr>
+                            <td><input style="padding-left: 10px;" type="password" id="password"
+                                    placeholder="Enter your password"></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="submit"><b>SIGN UP!</b></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;padding: 10px; font-size: 13px;">Have an Account?<a
+                                    href="*"><span><b> Login
+                                            Here!</b></span></a></td>
+                        </tr>
+                    </thead>
+                </table>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
